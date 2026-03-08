@@ -19,7 +19,7 @@ This guide shows how to install and update **PhoneBlock Mobile** directly from i
 
 Go to the [Discoverium releases page](https://github.com/cygnusx-1-org/Discoverium/releases) and download the latest `.apk` file listed under **Assets**.
 
-![Download the latest APK from the Assets section](images/discoverium-example.png)
+![Download the latest APK from the Assets section](https://raw.githubusercontent.com/wiki/haumacher/phoneblock/images/discoverium-example.png)
 
 Install the APK on your device. You may need to allow installation from unknown sources.
 
@@ -27,7 +27,7 @@ Install the APK on your device. You may need to allow installation from unknown 
 
 Open Discoverium and make sure it is running. It should look like this:
 
-![Discoverium app list showing only Discoverium itself](images/discoverium-step1.png)
+![Discoverium app list showing only Discoverium itself](https://raw.githubusercontent.com/wiki/haumacher/phoneblock/images/discoverium-step1.png)
 
 ## Step 3 — Import PhoneBlock Mobile
 
@@ -42,35 +42,35 @@ Click one of the links below **on your Android device** to import PhoneBlock Mob
 
 On the next screen, keep the default import format (**Raw JSON**) and tap **Continue**.
 
-![Import App dialog showing Raw JSON format](images/discoverium-step2.png)
+![Import App dialog showing Raw JSON format](https://raw.githubusercontent.com/wiki/haumacher/phoneblock/images/discoverium-step2.png)
 
 PhoneBlock Mobile should now appear in your app list:
 
-![App list showing Discoverium and PhoneBlock Mobile](images/discoverium-step3.png)
+![App list showing Discoverium and PhoneBlock Mobile](https://raw.githubusercontent.com/wiki/haumacher/phoneblock/images/discoverium-step3.png)
 
 ## Step 5 — Open the PhoneBlock Mobile entry
 
 Tap on **PhoneBlock Mobile** in Discoverium to open the app details page.
 
-![PhoneBlock Mobile entry showing Not installed](images/discoverium-step4.png)
+![PhoneBlock Mobile entry showing Not installed](https://raw.githubusercontent.com/wiki/haumacher/phoneblock/images/discoverium-step4.png)
 
 ## Step 6 — Install PhoneBlock Mobile
 
 Tap the **Install** button at the bottom of the app details page.
 
-![App details page with Install button](images/discoverium-step5.png)
+![App details page with Install button](https://raw.githubusercontent.com/wiki/haumacher/phoneblock/images/discoverium-step5.png)
 
 Confirm by tapping **Install** on the system dialog.
 
-![System install confirmation dialog](images/discoverium-step6.png)
+![System install confirmation dialog](https://raw.githubusercontent.com/wiki/haumacher/phoneblock/images/discoverium-step6.png)
 
-![Installation in progress](images/discoverium-step7.png)
+![Installation in progress](https://raw.githubusercontent.com/wiki/haumacher/phoneblock/images/discoverium-step7.png)
 
 ## Step 7 — Set PhoneBlock Mobile as default Caller ID app
 
 Open **Android Settings > Default apps** and set PhoneBlock Mobile as your **Default Caller ID & spam app** by selecting its radio button.
 
-![Android Default apps settings showing PhoneBlock Mobile selected](images/discoverium-step8.png)
+![Android Default apps settings showing PhoneBlock Mobile selected](https://raw.githubusercontent.com/wiki/haumacher/phoneblock/images/discoverium-step8.png)
 
 ## Done!
 
